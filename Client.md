@@ -18,3 +18,49 @@ Visit [Genius Developers Page](https://genius.com/developers) for a Token
 
 ---
 
+## Properties
+
+#### .key
+
+Genius Lyrics Client's API Key
+
+Returns: `string`
+
+Example:
+```js
+console.log(Genius.key)
+```
+
+#### .version
+
+Genius Lyrics Package Version
+
+Returns: `string`
+
+Example:
+```js
+console.log(Genius.version)
+```
+
+---
+
+## Methods
+
+#### .fetcher(endpoint)
+
+Fetches the Endpoint
+
+***Note: This is only for Advanced-Usage***
+
+Parameter | Type | Description
+----------|------|------------
+`endpoint` | string | Fetches using *node-fetch*
+
+Returns: `Promise {<pending>}`
+
+Example:
+```js
+Genius.fetcher('https://api.genius.com/search?q=faded')
+.then(res => console.log(res))
+.catch(e => console.error(e));
+```
