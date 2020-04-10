@@ -15,7 +15,7 @@ Visit [Genius Developers Page](https://genius.com/developers) for a Token
 
 #### Properties
 * [tracks](https://github.com/zyrouge/genius-lyrics/wiki/Tracks)
-* [artists]()
+* [artists](https://github.com/zyrouge/genius-lyrics/wiki/Artists)
 * [key](#key)
 * [version](#version)
 
