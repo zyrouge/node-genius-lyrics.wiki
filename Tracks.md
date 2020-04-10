@@ -9,7 +9,7 @@ Represents Genius Tracks Methods and Properties.
 
 ## Methods
 
-#### search
+### search
 
 Usage: `.search(song)`
 
@@ -28,7 +28,7 @@ Genius.tracks.search('faded')
 .catch(e => console.error(e));
 ```
 
-#### get
+### get
 
 Usage: `.get(id)`
 
