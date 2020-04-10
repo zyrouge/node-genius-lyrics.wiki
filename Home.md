@@ -8,3 +8,8 @@ Use NPM to install Genius Lyrics
 ```bash
 npm install genius-lyrics
 ```
+
+### Requiring
+```js
+const genius = require("genius-lyrics");
+```
