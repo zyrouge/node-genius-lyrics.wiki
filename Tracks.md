@@ -1,7 +1,7 @@
-### Client#Tracks
+## Client#Tracks
 Represents Genius Tracks Methods and Properties.
 
-#### Methods
+### Methods
 * [search](#search)
 * [get](#get)
 
