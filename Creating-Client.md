@@ -1,5 +1,3 @@
-# Creating Client
-
 ### Requiring Genius Lyrics
 ```js
 const genius = require("genius-lyrics");
