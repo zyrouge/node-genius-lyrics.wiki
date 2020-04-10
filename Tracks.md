@@ -7,6 +7,8 @@ Represents Genius Tracks Methods and Properties.
 
 ---
 
+## Methods
+
 #### .search(song)
 
 Searches the Song in Genius API
@@ -23,8 +25,6 @@ Genius.tracks.search('faded')
 .then(songs => console.log(songs))
 .catch(e => console.error(e));
 ```
-
----
 
 #### .search(id)
 
