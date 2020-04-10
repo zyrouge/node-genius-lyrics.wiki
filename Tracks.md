@@ -1,0 +1,44 @@
+### Client#Tracks
+Represents Genius Tracks Methods and Properties.
+
+#### Methods
+* [search](#search)
+* [get](#get)
+
+---
+
+#### .search(song)
+
+Searches the Song in Genius API
+
+Parameter | Type | Description
+----------|------|------------
+`song` | string | Search terms
+
+Returns: `Promise {<Tracks>}`
+
+Example:
+```js
+Genius.tracks.search('faded')
+.then(songs => console.log(songs))
+.catch(e => console.error(e));
+```
+
+---
+
+#### .search(id)
+
+Searches the song for the Corresponding ID in API
+
+Parameter | Type | Description
+----------|------|------------
+`id` | string or number | ID of a Song in Genius
+
+Returns: `Promise {<Track>}`
+
+Example:
+```js
+Genius.tracks.get('62711')
+.then(song => console.log(song))
+.catch(e => console.error(e));
+```
