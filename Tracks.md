@@ -2,14 +2,16 @@
 Represents Genius Tracks Methods and Properties.
 
 #### Methods
-* [search](#.search(song))
-* [get](#.get(id))
+* [search](#search)
+* [get](#get)
 
 ---
 
 ## Methods
 
-#### .search(song)
+#### search
+
+Usage: `.search(song)`
 
 Searches the Song in Genius API
 
@@ -26,7 +28,9 @@ Genius.tracks.search('faded')
 .catch(e => console.error(e));
 ```
 
-#### .get(id)
+#### get
+
+Usage: `.get(id)`
 
 Searches the song for the Corresponding ID in API
 
