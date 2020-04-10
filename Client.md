@@ -1,7 +1,13 @@
 ### Creating an Actual Client
+* **Method 1**
 ```js
 const genius = require("genius-lyrics");
 const Genius = new genius.Client('your-genius-token');
+```
+* **Method 2**
+```js
+const genius = require("genius-lyrics");
+const Genius = new genius('your-genius-token');
 ```
 Visit [Genius Developers Page](https://genius.com/developers) for a Token
 
