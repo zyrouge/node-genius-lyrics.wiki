@@ -26,7 +26,7 @@ Genius.tracks.search('faded')
 .catch(e => console.error(e));
 ```
 
-#### .search(id)
+#### .get(id)
 
 Searches the song for the Corresponding ID in API
 
