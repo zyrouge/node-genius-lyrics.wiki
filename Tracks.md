@@ -2,8 +2,8 @@
 Represents Genius Tracks Methods and Properties.
 
 #### Methods
-* [search](#search)
-* [get](#get)
+* [search](#search(song))
+* [get](#get(id))
 
 ---
 
