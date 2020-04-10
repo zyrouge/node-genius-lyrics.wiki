@@ -14,7 +14,7 @@ Visit [Genius Developers Page](https://genius.com/developers) for a Token
 ---
 
 #### Properties
-* [tracks]()
+* [tracks](https://github.com/zyrouge/genius-lyrics/wiki/Tracks)
 * [artists]()
 * [key](#key)
 * [version](#version)
@@ -26,7 +26,9 @@ Visit [Genius Developers Page](https://genius.com/developers) for a Token
 
 ## Properties
 
-#### .key
+### key
+
+Usage: `.key`
 
 Genius Lyrics Client's API Key
 
@@ -37,7 +39,9 @@ Example:
 console.log(Genius.key)
 ```
 
-#### .version
+### version
+
+Usage: `.version`
 
 Genius Lyrics Package Version
 
@@ -52,7 +56,9 @@ console.log(Genius.version)
 
 ## Methods
 
-#### .fetcher(endpoint)
+### fetcher
+
+Usage: `.fetcher(endpoint)`
 
 Fetches the Endpoint
 
