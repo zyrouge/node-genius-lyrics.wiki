@@ -66,7 +66,7 @@ Fetches the Endpoint
 
 Parameter | Type | Description
 ----------|------|------------
-`endpoint` | string | Fetches using *node-fetch*
+`endpoint` | string | Fetches using *node-fetch*. Refer [this](https://docs.genius.com/)
 
 Returns: `Promise {<pending>}`
 
