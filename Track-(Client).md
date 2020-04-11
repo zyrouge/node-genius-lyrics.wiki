@@ -63,7 +63,7 @@ Usage: `.id`
 
 Represents ID of a Track.
 
-Returns: `string or number`
+Returns: `string | number`
 
 ### thumbnail
 
