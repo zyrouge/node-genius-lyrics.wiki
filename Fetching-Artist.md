@@ -13,7 +13,7 @@ Genius.artists.get("653414")
 ```js
 const Genius = new (require("genius-lyrics"))("your-token-here");
 
-async function lyrics() {
+async function getArtist() {
      try {
           const artist = await Genius.artists.get("653414");
           console.log(artist);
@@ -22,5 +22,5 @@ async function lyrics() {
      }
 }
 
-lyrics();
+getArtist();
 ```
