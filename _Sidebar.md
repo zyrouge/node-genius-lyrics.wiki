@@ -1,3 +1,4 @@
+**[Genius Lyrics (NPM)](https://www.npmjs.com/package/genius-lyrics)**
 * [Home](https://github.com/zyrouge/genius-lyrics/wiki)
 * [Client](https://github.com/zyrouge/genius-lyrics/wiki/Client)
   * [Tracks](https://github.com/zyrouge/genius-lyrics/wiki/Tracks)
