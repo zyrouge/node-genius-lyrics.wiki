@@ -7,3 +7,4 @@
   * [Tracks (Class)](https://github.com/zyrouge/genius-lyrics/wiki/Tracks-(Class))
   * [Track (Class)](https://github.com/zyrouge/genius-lyrics/wiki/Track-(Class))
   * [Artist (Class)](https://github.com/zyrouge/genius-lyrics/wiki/Artist-(Class))
+* Examples
