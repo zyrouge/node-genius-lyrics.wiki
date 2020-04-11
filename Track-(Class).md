@@ -55,7 +55,7 @@ Usage: `.titles`
 
 Represents Additional Titles of a Track.
 
-Returns: `{ full: string, featured: string }`
+Returns: [Titles](https://github.com/zyrouge/genius-lyrics/wiki/Titles)
 
 ### id
 
