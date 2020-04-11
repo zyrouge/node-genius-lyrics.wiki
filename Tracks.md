@@ -11,13 +11,14 @@ Represents Genius Tracks Methods and Properties.
 
 ### search
 
-Usage: `.search(song)`
+Usage: `.search(song, options)`
 
 Searches the Song in Genius API
 
 Parameter | Type | Description
 ----------|------|------------
 `song` | string | Search terms
+`options` | [trackOptions]() | Extra Options for convenience
 
 Returns: `Promise {<Tracks>}`
 
