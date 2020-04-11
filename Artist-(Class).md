@@ -24,7 +24,7 @@ Represents a Genius Artist.
 ### songs
 
 Usage: `.songs(options)`
-
+https://github.com/zyrouge/genius-lyrics/wiki/Options-(Artist-Songs)
 Returns an Array of Songs by the Artist.
 
 Returns: `Promise {<Tracks>}`
