@@ -54,7 +54,7 @@ Usage: `.id`
 
 Represents ID of a Artist.
 
-Returns: `string or number`
+Returns: `string | number`
 
 ### url
 
@@ -94,7 +94,7 @@ Usage: `.iq`
 
 Represents IQ of a Artist.
 
-Returns: `string or number`
+Returns: `string | number`
 
 ### socialmedia
 
