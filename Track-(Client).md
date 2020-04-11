@@ -55,7 +55,7 @@ Usage: `.titles`
 
 Represents Additional Titles of a Track.
 
-Returns: `{ full, featured }`
+Returns: `{ full: string, featured: string }`
 
 ### id
 
