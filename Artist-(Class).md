@@ -106,7 +106,7 @@ Usage: `.socialmedia`
 
 Represents Social Media URLs of a Artist.
 
-Returns: `{ facebook: string, twitter: string }`
+Returns: [Social Media](https://github.com/zyrouge/genius-lyrics/wiki/Social-Media)
 
 ### verified
 
@@ -114,7 +114,7 @@ Usage: `.verified`
 
 Represents Verified State of a Artist.
 
-Returns: `{ normal: boolean, meme: boolean }`
+Returns: [Verified](https://github.com/zyrouge/genius-lyrics/wiki/Verified)
 
 ### user
 
